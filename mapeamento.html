@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conheça o IF Baiano – Mapeamento</title>
+  <meta name="description" content="Formulário para indicar setores, professores, técnicos e produções ou solicitar correções no portal Conheça o IF Baiano.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+  <header id="topo">
+    <div class="container">
+      <p class="marca">Conheça o IF Baiano <small>Campus Senhor do Bonfim</small></p>
+      <nav id="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="setores.html">Setores</a></li>
+          <li><a href="professores.html">Professores</a></li>
+          <li><a href="tecnicos.html">Técnicos</a></li>
+          <li><a href="producoes.html">Produções</a></li>
+          <li><a href="mapeamento.html" aria-current="page">Mapeamento</a></li>
+          <li><a href="desenvolvedores.html">Desenvolvedores</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="destaque-topo" aria-labelledby="titulo-mapeamento-pagina">
+      <div class="container">
+        <h1 id="titulo-mapeamento-pagina">Mapeamento e colaboração</h1>
+        <p>Ajude a manter o portal atualizado indicando pessoas, setores e produções do campus ou solicitando correções de informações já publicadas.</p>
+        <nav class="indice" aria-label="Nesta página">
+          <ul>
+            <li><a href="#secao-indicacao">Indicar novo cadastro</a></li>
+            <li><a href="#secao-correcao">Solicitar correção</a></li>
+            <li><a href="#fluxo-solicitacoes">Como funciona</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <section class="secao" id="secao-indicacao" aria-labelledby="titulo-indicacao">
+      <div class="container">
+        <h2 id="titulo-indicacao">Indicar pessoa, setor ou produção</h2>
+        <p>O envio funciona como uma solicitação de levantamento. As informações não são publicadas automaticamente: a equipe confere os dados, solicita autorização e valida o texto com o responsável antes de publicar.</p>
+
+        <form class="formulario" id="form-indicacao" action="#" method="post">
+          <fieldset>
+            <legend>Identificação de quem envia</legend>
+            <div class="campo">
+              <label for="ind-nome-remetente">Seu nome completo</label>
+              <input type="text" id="ind-nome-remetente" name="nome_remetente" required>
+            </div>
+            <div class="campo">
+              <label for="ind-vinculo">Vínculo com o IF Baiano</label>
+              <select id="ind-vinculo" name="vinculo" required>
+                <option value="">Selecione uma opção</option>
+                <option value="estudante">Estudante</option>
+                <option value="docente">Professor ou professora</option>
+                <option value="tecnico">Técnico ou técnica administrativa</option>
+                <option value="comunidade">Visitante ou comunidade externa</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="ind-curso-setor">Seu curso ou setor</label>
+              <input type="text" id="ind-curso-setor" name="curso_setor" required>
+            </div>
+            <div class="campo">
+              <label for="ind-email">E-mail institucional</label>
+              <input type="email" id="ind-email" name="email_institucional" placeholder="nome@ifbaiano.edu.br" required>
+            </div>
+            <div class="campo">
+              <label for="ind-telefone">Telefone (opcional)</label>
+              <input type="tel" id="ind-telefone" name="telefone">
+            </div>
+            <div class="campo">
+              <label for="ind-relacao">Relação com a indicação</label>
+              <input type="text" id="ind-relacao" name="relacao_indicacao" placeholder="Ex.: sou o próprio servidor, sou aluno do setor, conheço o projeto" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Dados da indicação</legend>
+            <div class="campo">
+              <label for="ind-categoria">Categoria da indicação</label>
+              <select id="ind-categoria" name="categoria" required>
+                <option value="">Selecione uma categoria</option>
+                <option value="setor">Setor do campus</option>
+                <option value="professor">Professor ou professora</option>
+                <option value="tecnico">Técnico ou técnica administrativa</option>
+                <option value="producao">Produção do campus</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="ind-titulo-nome">Nome completo da pessoa, nome/sigla do setor ou título da produção</label>
+              <input type="text" id="ind-titulo-nome" name="titulo_ou_nome" required>
+            </div>
+            <div class="campo">
+              <label for="ind-area-setor">Setor, área de atuação ou tipo de produção</label>
+              <input type="text" id="ind-area-setor" name="area_ou_setor" placeholder="Ex.: CAE, Informática, Livro, Artigo, Projeto" required>
+            </div>
+            <div class="campo">
+              <label for="ind-contato-indicado">Contato institucional do indicado (e-mail ou setor de referência)</label>
+              <input type="text" id="ind-contato-indicado" name="contato_indicado">
+            </div>
+            <div class="campo">
+              <label for="ind-detalhes">Informações principais</label>
+              <textarea id="ind-detalhes" name="detalhes" rows="5" placeholder="Informe localização e horário (se setor); formação, cursos e disciplinas (se professor); cargo e atividades (se técnico); ou autoria, ano e descrição (se produção)." required></textarea>
+            </div>
+            <div class="campo">
+              <label for="ind-link">Link de referência, Currículo Lattes ou página oficial (opcional)</label>
+              <input type="url" id="ind-link" name="link_referencia" placeholder="https://">
+            </div>
+          </fieldset>
+
+          <button class="botao" type="submit">Enviar indicação</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao" id="secao-correcao" aria-labelledby="titulo-correcao">
+      <div class="container">
+        <h2 id="titulo-correcao">Solicitar correção ou atualização</h2>
+        <p>Encontrou alguma informação desatualizada ou incorreta no portal? Preencha os campos abaixo para que a equipe faça a verificação com o responsável.</p>
+
+        <form class="formulario" id="form-correcao" action="#" method="post">
+          <fieldset>
+            <legend>Identificação de quem solicita</legend>
+            <div class="campo">
+              <label for="cor-nome">Seu nome completo</label>
+              <input type="text" id="cor-nome" name="nome_solicitante" required>
+            </div>
+            <div class="campo">
+              <label for="cor-vinculo">Vínculo com o IF Baiano</label>
+              <select id="cor-vinculo" name="vinculo_solicitante" required>
+                <option value="">Selecione uma opção</option>
+                <option value="estudante">Estudante</option>
+                <option value="docente">Professor ou professora</option>
+                <option value="tecnico">Técnico ou técnica administrativa</option>
+                <option value="comunidade">Visitante ou comunidade externa</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="cor-email">E-mail institucional para confirmação</label>
+              <input type="email" id="cor-email" name="email_confirmacao" placeholder="nome@ifbaiano.edu.br" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Detalhes da correção</legend>
+            <div class="campo">
+              <label for="cor-pagina">Página do portal</label>
+              <select id="cor-pagina" name="pagina" required>
+                <option value="">Selecione a página</option>
+                <option value="index.html">Início</option>
+                <option value="setores.html">Setores</option>
+                <option value="professores.html">Professores</option>
+                <option value="tecnicos.html">Técnicos</option>
+                <option value="producoes.html">Produções</option>
+                <option value="desenvolvedores.html">Desenvolvedores</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="cor-atual">Informação atual exibida na página</label>
+              <textarea id="cor-atual" name="informacao_atual" rows="3" required></textarea>
+            </div>
+            <div class="campo">
+              <label for="cor-nova">Correção ou atualização sugerida</label>
+              <textarea id="cor-nova" name="correcao_sugerida" rows="3" required></textarea>
+            </div>
+            <div class="campo">
+              <label for="cor-justificativa">Justificativa e fonte da informação</label>
+              <textarea id="cor-justificativa" name="justificativa_fonte" rows="3" required></textarea>
+            </div>
+          </fieldset>
+
+          <button class="botao" type="submit">Enviar solicitação de correção</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao" id="fluxo-solicitacoes" aria-labelledby="titulo-fluxo">
+      <div class="container">
+        <h2 id="titulo-fluxo">Como funciona o fluxo de solicitações</h2>
+        <ol>
+          <li>Recebimento da indicação ou pedido de correção.</li>
+          <li>Conferência inicial pela equipe responsável.</li>
+          <li>Contato com a pessoa ou setor envolvido.</li>
+          <li>Complementação dos dados necessários.</li>
+          <li>Solicitação de autorização de uso de imagem e informações.</li>
+          <li>Produção ou ajuste da página em HTML e CSS.</li>
+          <li>Validação final pelo responsável.</li>
+          <li>Publicação no portal.</li>
+        </ol>
+        <p class="aviso">Devido à grande quantidade de provas, trabalhos, projetos e ao IFestival, não foi possível realizar a conferência das informações pelas pessoas do setor da CAE. Última atualização: <time datetime="2026-12-06">06/12/2026</time>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="rodape">
+    <div class="container">
+      <p>Portal Conheça o IF Baiano — Projeto acadêmico desenvolvido na disciplina de Web I, do curso Técnico em Informática Integrado ao Ensino Médio, 2º ano, IF Baiano Campus Senhor do Bonfim — 2026.</p>
+      <p>Finalidade acadêmica e informativa. Conheça quem desenvolveu o portal na página <a href="desenvolvedores.html">Desenvolvedores</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
