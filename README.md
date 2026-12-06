@@ -29,7 +29,7 @@ Reunir informações confirmadas pelas próprias pessoas e setores do campus. Os
 
 - Kanban (Trello): https://trello.com/b/uFMrwcZp/conhecendooif
 - Google Drive: https://drive.google.com/drive/folders/1lJNjkXqnLr0k94V6uyvtqOGjBhLkfCA9
-- Google Sheets: https://docs.google.com/spreadsheets/d/1wKqKBxU5fvBcdkIe6bruSHXA8tqmdeZjO72ogVbNcCk/edit
+- Google Sheets: https://docs.google.com/spreadsheets/d/1wKqKBxU5fvBcdkIe6bruSHXA8tqmdeZjO72ogVbNcCk/view
 
 ## Páginas do portal
 
