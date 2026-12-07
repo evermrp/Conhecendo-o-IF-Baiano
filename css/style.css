@@ -26,6 +26,15 @@ img {
     border-radius: 8px;
 }
 
+.foto-dev {
+    width: 100%;
+    max-width: 240px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
 a {
     color: var(--link);
 }
